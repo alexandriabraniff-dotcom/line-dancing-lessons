@@ -1,7 +1,7 @@
 /* ── Business contact details ──────────────────────────────
    Used by the footer and Contact page. Set `phone` to show it. */
 export const site = {
-  email: "wildflowerlinedancing@gmail.com",
+  email: "hello@wildflowerlinedancing.com",
   phone: "(250) 650-1391" as string | null,
   serviceArea: "Greater Vancouver",
   socials: [

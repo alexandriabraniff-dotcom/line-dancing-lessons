@@ -101,7 +101,7 @@ const structuredData = {
       image: `${SITE_URL}/hero-bg.png`,
       description: SITE_DESCRIPTION,
       slogan: "It's more than a dance, it's a good time.",
-      email: "wildflowerlinedancing@gmail.com",
+      email: "hello@wildflowerlinedancing.com",
       telephone: "+1-250-650-1391",
       priceRange: "$$",
       currenciesAccepted: "CAD",
